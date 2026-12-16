@@ -11,7 +11,7 @@ Contents:
 
 ### Running it
 
-1. Open `LLM_For_GenAI_A1.ipynb` in Colab and choose *Runtime > Change runtime type > T4 GPU*.
-2. Choose *Runtime > Run all* and allow Google Drive access when asked.
+1. Open `LLM_For_GenAI_A1.ipynb` in Jupyter or VS Code with this repository as the working directory and select a CUDA-enabled GPU runtime.
+2. Run the notebook cells from top to bottom. The first cell installs the required Python packages.
 
-The setup cell clones this repository into `/content`, so the PDFs and the Q&A file come from GitHub and nothing has to be uploaded. Qwen2.5-0.5B is downloaded from Hugging Face. Every run writes to a new timestamped folder under `MyDrive/LLM_For_GenAI_Assignment_1A/`, so no earlier checkpoint or result is reused. The last cell collects the submission files into `submission/` in that folder and can export the HTML.
+The notebook reads PDFs and Q&A data from the local `Raw_dataset/` and `assignment_1a_data/` folders; it does not clone the repository or mount cloud storage. Qwen2.5-0.5B is downloaded from Hugging Face. Every run writes to a new timestamped folder under `runs/LLM_For_GenAI_Assignment_1A/`, so no earlier checkpoint or result is reused. The last cell collects the submission files into `submission/` in that folder and can export the HTML.
